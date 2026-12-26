@@ -2,10 +2,10 @@
 
 ```javascript
 const profile = {
-  work_on: "something",
-  learning: "arabic, powershell, c#, unity, unreal engine",
-  playing: "Super Meat Boy",
-  watching: "Monster",
+  work_on: "projects for school",
+  learning: "arabic, powershell, unity, unreal engine, git, frontend",
+  playing: "Slay the Spire",
+  watching: "Hajime no Ippo",
   see_my_projects_here: "https://bou-ciel1.github.io/Mon-Portfolio/index.html",
   fun_fact: "Road 96 is my favorite video game",
 };
